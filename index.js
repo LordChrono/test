@@ -1,6 +1,6 @@
-const filterByAge = () => {};
+const filterByAge = (array) => { if (array.age <= 50) return array};
 
-const filterByScore = () => {};
+const filterByScore = (array) => {if (array.score >= 75) return array};
 
 const filterByServiceRecord = () => {};
 
